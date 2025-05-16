@@ -28,6 +28,8 @@ fn main() {
     let string2 = String::from("longer");
     let result = longest(&string1, &string2);
     println!("Longest string: {}", result);
+    println!("string1: {}", string1);
+    println!("string2: {}", string2);
 
     // Example 4: Different scopes
     let string1 = String::from("hello");

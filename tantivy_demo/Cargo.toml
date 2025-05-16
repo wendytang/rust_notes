@@ -1,0 +1,8 @@
+[package]
+name = "tantivy_demo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tantivy = "0.24.1"
+tempfile = "3.19.1"
