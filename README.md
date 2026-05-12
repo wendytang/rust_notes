@@ -30,6 +30,16 @@ rust_notes/
 │   │   └── custom_logger.rs  # Custom logger configuration
 │   └── README.md          # Logging-specific documentation
 │
+├── pattern_matching/      # Pattern matching tutorial
+│   ├── Cargo.toml
+│   ├── src/
+│   │   └── main.rs        # Main match demonstration
+│   ├── examples/
+│   │   ├── destructuring.rs
+│   │   ├── if_while_let.rs
+│   │   └── match_guards.rs
+│   └── README.md          # Pattern matching documentation
+│
 └── src/                   # Other examples
     └── error_example.rs   # Error handling patterns
 ```
@@ -66,6 +76,16 @@ Shows error handling patterns.
 cargo run --bin error_example
 ```
 
+### 5. Pattern Matching Tutorial
+Explains `match`, destructuring, guards, and `if let`/`while let`.
+```bash
+cd pattern_matching
+cargo run
+cargo run --example destructuring
+cargo run --example match_guards
+cargo run --example if_while_let
+```
+
 ## Key Concepts Covered
 
 1. **Memory Management**
@@ -89,6 +109,13 @@ cargo run --bin error_example
    - Error propagation
    - Custom error types
    - Result and Option patterns
+
+5. **Pattern Matching**
+   - Exhaustive `match`
+   - Enum variant matching
+   - Struct and tuple destructuring
+   - Match guards
+   - `if let` and `while let`
 
 ## Running Examples
 
